@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaylorCloud Security Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>TaylorCloud Security Demo</h1>
+    <p id="auth-status" class="status">Checking authentication status…</p>
+
+    <section class="actions" aria-label="Authentication actions">
+      <a class="button primary" href="/auth/login">Sign in with Cognito</a>
+      <a class="button secondary" href="/auth/logout">Sign out</a>
+    </section>
+
+    <section class="panel">
+      <h2>API tests</h2>
+      <p><a href="/health">Health check</a></p>
+      <p><a href="/api/public">Public API</a></p>
+      <p><a href="/api/profile">Authenticated profile API</a></p>
+      <p><a href="/api/admin">Admin-only API</a></p>
+    </section>
+
+    <section class="panel">
+      <h2>Signed-in user</h2>
+      <pre id="user-details">Not loaded.</pre>
+    </section>
+  </main>
+</body>
+</html>

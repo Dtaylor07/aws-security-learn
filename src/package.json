@@ -1,0 +1,25 @@
+{
+  "name": "taylorcloud-security-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js security demo with Amazon Cognito authentication",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.900.0",
+    "@aws-sdk/lib-dynamodb": "^3.900.0",
+    "aws-jwt-verify": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "winston": "^3.17.0"
+  }
+}
